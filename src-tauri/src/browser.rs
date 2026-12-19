@@ -228,7 +228,7 @@ pub struct AudibleTab {
 }
 
 pub fn is_firefox_family(app_key: &str) -> bool {
-    matches!(app_key, "firefox" | "librewolf" | "waterfox" | "floorp" | "zen" | "tor-browser" | "mullvad-browser" | "firefox-developer-edition")
+    matches!(app_key, "firefox" | "firefox-esr" | "palemoon" | "pale-moon" | "seamonkey" | "firedragon" | "zen-browser" | "librewolf" | "waterfox" | "floorp" | "zen" | "tor-browser" | "mullvad-browser" | "firefox-developer-edition")
 }
 
 #[derive(Default)]
