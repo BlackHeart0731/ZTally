@@ -6,7 +6,7 @@ use std::sync::Arc;
 use std::time::{Duration, Instant};
 
 pub const BROWSERS: &[&str] = &[
-    "firefox", "firefox-esr", "librewolf", "waterfox", "floorp", "zen", "chrome", "google-chrome", "chromium",
+    "ink-boss", "firefox", "firefox-esr", "librewolf", "waterfox", "floorp", "zen", "chrome", "google-chrome", "chromium",
     "brave", "brave-browser", "msedge", "microsoft-edge", "vivaldi", "opera", "epiphany", "thorium", "mullvad-browser",
     "tor-browser", "yandex", "arc", "min", "qutebrowser", "falkon", "midori", "helium",
 ];
